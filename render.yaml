@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: modcloud-worker
+    runtime: docker
+    plan: free
+    envVars:
+      - key: MASTER_URL
+        value: wss://api.modvc.org/cluster-hub
+      - key: WORKER_TOKEN
+        sync: false
+      - key: TUNNEL_DOMAIN
+        sync: false
+      - key: CF_TUNNEL_TOKEN
+        sync: false
