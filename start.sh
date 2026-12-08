@@ -23,7 +23,8 @@ cat << EOF > /app/config.json
   "tunnelDomain": "${TUNNEL_DOMAIN}",
   "routerPort": ${ROUTER_PORT},
   "dataDir": "/app/data",
-  "engine": "process"
+  "engine": "static",
+  "staticOnly": true
 }
 EOF
 

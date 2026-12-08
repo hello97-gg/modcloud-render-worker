@@ -4,6 +4,8 @@ services:
     runtime: docker
     plan: free
     envVars:
+      - key: STATIC_ONLY
+        value: "true"
       - key: MASTER_URL
         value: wss://api.modvc.org/cluster-hub
       - key: WORKER_TOKEN
